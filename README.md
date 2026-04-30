@@ -211,8 +211,8 @@ This project is private and proprietary.
 
 ## 👤 Author
 
-**Ashutosh Kumar Rao**
-- GitHub: [@ASHUTOSH-KUMAR-RAO](https://github.com/ASHUTOSH-KUMAR-RAO)
+**Prathamesh Nale**
+- GitHub: https://github.com/prathameshna
 
 ---
 
